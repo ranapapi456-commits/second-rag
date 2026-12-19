@@ -295,7 +295,7 @@ def generate_answer(question, retrieved_chunks, api_key):
 
     response = client.chat.completions.create(
 
-        model="llama-3.1-8b-instant",
+        model="openai/gpt-oss-120b",
 
         temperature=0.1,
 
